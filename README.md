@@ -8,11 +8,11 @@ Collect every task that reaches the `TESTING` column of a GitHub Project, decide
 
 ### 1. GitHub TESTING <-> Google Sheets sync
 
-![GitHub TESTING to Google Sheets sync - n8n Workflow](Doc/GitSetTicket.jpg)
+![GitHub TESTING to Google Sheets sync - n8n Workflow](doc/GitSetTicket.jpg)
 
 ### 2. QA checklist generator
 
-![QA checklist generator - n8n Workflow](Doc/AddUADeskr.jpg)
+![QA checklist generator - n8n Workflow](doc/AddUADeskr.jpg)
 
 ## 📌 About the Project
 
